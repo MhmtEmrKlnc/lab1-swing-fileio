@@ -1,0 +1,6 @@
+/bin/
+/out/
+*.class
+projects.txt
+.idea/
+*.iml
